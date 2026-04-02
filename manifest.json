@@ -1,0 +1,9 @@
+{
+  "name": "Bridge PDF Editor",
+  "short_name": "BridgePDF",
+  "start_url": "./bridge_pdf_editor.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": []
+}
